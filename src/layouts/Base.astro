@@ -121,7 +121,10 @@ const active =
     <footer class="border-t border-line px-4 py-6 text-sm text-muted sm:px-10 lg:px-16">
       <div class="flex max-w-[64rem] flex-wrap items-center justify-between gap-3">
         <p>{site.name}. Your progress is stored in this browser only.</p>
-        <a href={site.repo} class="underline underline-offset-4 hover:text-ink">Source on GitHub</a>
+        <span class="flex flex-wrap gap-x-4 gap-y-1">
+          <a href={site.repo} class="underline underline-offset-4 hover:text-ink">Source on GitHub</a>
+          <a href="https://github.com/Joshi595/JobGambit" class="underline underline-offset-4 hover:text-ink">Also by the author: JobGambit</a>
+        </span>
       </div>
     </footer>
 

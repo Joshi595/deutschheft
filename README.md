@@ -177,3 +177,7 @@ Pushing to `main` runs the checks and deploys to GitHub Pages through
 ## Built with
 
 Astro, React, TypeScript, Tailwind CSS, nanostores, ts-fsrs and Vitest.
+
+## Also by the author
+
+[JobGambit](https://github.com/Joshi595/JobGambit): finds jobs and writes a CV and cover letter for each one with the AI plan you already pay for. Runs on your own computer, MIT.
